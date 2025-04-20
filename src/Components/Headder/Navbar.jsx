@@ -8,19 +8,19 @@ const Navbar = () => {
       
       <div className="navbar-start">
         <img className="w-10 h-10 mr-2" src={navimage} alt="Logo" />
-        <span className="text-2xl font-bold text-gray-800">Law.BD</span>
+        <span className="text-3xl font-bold text-gray-800">Law.BD</span>
       </div>
 
       
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1 gap-4">
+        <ul className="menu menu-horizontal px-1 gap-4 text-2xl">
             <li>
                 <NavLink to="/" className={({ isActive }) =>
                     isActive ? "text-blue-600 font-semibold" : "text-gray-600"
                 }> Home </NavLink>
             </li>
           <li>
-            <NavLink to="/My-Bookings" className={({ isActive }) =>
+            <NavLink to="/my-bookings" className={({ isActive }) =>
                 isActive ? "text-blue-600 font-semibold" : "text-gray-600"
               }> My-Bookings </NavLink>
           </li>
@@ -30,7 +30,7 @@ const Navbar = () => {
               }>Blogs </NavLink>
           </li>
           <li>
-            <NavLink to="/Contact Us" className={({ isActive }) =>
+            <NavLink to="/contact Us" className={({ isActive }) =>
               isActive ? "text-blue-600 font-semibold" : "text-gray-600" }> Contact Us
             </NavLink>
           </li>
@@ -39,7 +39,7 @@ const Navbar = () => {
 
       
       <div className="navbar-end">
-        <button className="btn btn-success text-white rounded-2xl hover:bg-green-700">
+        <button className="btn btn-success text-2xl px-8 py-6 text-white rounded-2xl hover:bg-green-700">
           Contact Now
         </button>
       </div>

@@ -18,7 +18,9 @@ const Banner = () => {
             <p className="mb-5">
             Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.
             </p>
-            <button className="btn btn-active btn-success hover:bg-green-800 text-white rounded-2xl">Contact Now</button>
+            <button className="btn btn-success text-2xl px-8 py-6 text-white rounded-2xl hover:bg-green-700">
+          Contact Now
+        </button>
           </div>
         </div>
       </div>
