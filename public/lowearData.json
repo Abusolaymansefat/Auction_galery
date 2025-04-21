@@ -13,6 +13,7 @@
       "description": "Barrister Mahmud is a seasoned criminal law expert with over 12 years of courtroom experience handling high-profile defense cases.",
       "appointmentDate": "2025-04-21",
       "appointmentTime": "10:00 AM",
+      "appointmentDay": "Sunday",
       "status": "Pending"
     },
     {
@@ -29,6 +30,7 @@
       "description": "Advocate Farzana specializes in family disputes, divorce, and child custody matters with a gentle and client-focused approach.",
       "appointmentDate": "2025-04-22",
       "appointmentTime": "11:30 AM",
+      "appointmentDay": "Monday",
       "status": "Confirmed"
     },
     {
@@ -45,6 +47,7 @@
       "description": "Expert in property and land-related legal matters, Advocate Hossain helps clients with land disputes, registration, and verification.",
       "appointmentDate": "2025-04-23",
       "appointmentTime": "02:00 PM",
+      "appointmentDay": "Tuesday",
       "status": "Pending"
     },
     {
@@ -61,6 +64,7 @@
       "description": "With 15 years of experience in corporate law, Barrister Kabir advises companies on compliance, contracts, and mergers.",
       "appointmentDate": "2025-04-24",
       "appointmentTime": "09:00 AM",
+      "appointmentDay": "Wednesday",
       "status": "Cancelled"
     },
     {
@@ -77,6 +81,7 @@
       "description": "Skilled in immigration processes and visa laws, Advocate Nasreen helps clients with work permits, asylum, and citizenship.",
       "appointmentDate": "2025-04-25",
       "appointmentTime": "03:30 PM",
+      "appointmentDay": "Thursday",
       "status": "Confirmed"
     },
     {
@@ -93,6 +98,7 @@
       "description": "Civil litigation specialist, Barrister Imran is known for handling complex civil disputes and contract enforcement cases.",
       "appointmentDate": "2025-04-26",
       "appointmentTime": "12:00 PM",
+      "appointmentDay": "Friday",
       "status": "Pending"
     },
     {
@@ -109,6 +115,7 @@
       "description": "Advocate Tania focuses on labor laws, workplace rights, and employee benefits with practical legal strategies.",
       "appointmentDate": "2025-04-27",
       "appointmentTime": "01:15 PM",
+      "appointmentDay": "Monday",
       "status": "Confirmed"
     },
     {
@@ -125,6 +132,7 @@
       "description": "Experienced in criminal defense, Barrister Khaled has defended hundreds of clients in criminal courts with strong legal arguments.",
       "appointmentDate": "2025-04-28",
       "appointmentTime": "10:45 AM",
+      "appointmentDay": "Saturday",
       "status": "Pending"
     },
     {
@@ -141,6 +149,7 @@
       "description": "Tax law specialist, Advocate Lubna offers guidance on income tax, VAT, and legal tax planning for businesses and individuals.",
       "appointmentDate": "2025-04-29",
       "appointmentTime": "04:00 PM",
+      "appointmentDay": "Saturday",
       "status": "Confirmed"
     },
     {
@@ -157,6 +166,7 @@
       "description": "Dedicated to family law, Barrister Noman assists clients in navigating complex family matters with empathy and legal clarity.",
       "appointmentDate": "2025-04-30",
       "appointmentTime": "11:00 AM",
+      "appointmentDay": "Saturday",
       "status": "Cancelled"
     },
     {
@@ -173,6 +183,7 @@
       "description": "An expert in intellectual property rights, Advocate Rumi protects creative works, patents, and trademarks with legal precision.",
       "appointmentDate": "2025-05-01",
       "appointmentTime": "01:00 PM",
+      "appointmentDay": "Sunday",
       "status": "Confirmed"
     },
     {
@@ -189,6 +200,7 @@
       "description": "Corporate legal advisor Barrister Asif works with startups and corporations on legal structuring, contracts, and policies.",
       "appointmentDate": "2025-05-02",
       "appointmentTime": "09:30 AM",
+      "appointmentDay": "Monday",
       "status": "Pending"
     }
   ]

@@ -1,24 +1,35 @@
-import React from 'react';
-import {
-    createBrowserRouter,
-  } from "react-router";
+import { createBrowserRouter } from "react-router";
 import Root from '../Pages/Root/Root/Root';
-import ErrorPage from '../Pages/Root/ErrorPage/ErrorPage';
 import Home from '../Pages/Home/Home';
+import LawyerDetails from '../Pages/LawyerDetails/LawyerDetails';
+import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 
 export const router = createBrowserRouter([
-    {
-      path: "/",
-      Component: Root,
-      errorElement: <ErrorPage></ErrorPage>,
-      children:[
-        {
-            index: true,
-            path: "/",
-            loader: () => fetch('./lowearData.json'),
-            Component: Home
-            
-        }
-      ]
-    }  
-  ]);
+  {
+    path: "/",
+    errorElement: <ErrorPage />,
+    element: <Root />,
+    children: [
+      {
+        index: true,
+        loader: () => fetch('/lowearData.json'),
+        element: <Home />
+      },
+      {
+        path: "/lawyer/:id",
+        loader: async ({ params }) => {
+          const res = await fetch('/lowearData.json');
+          const data = await res.json();
+          const selectedLawyer = data.find(lawyer => lawyer.id === parseInt(params.id));
+          if (!selectedLawyer) {
+            throw new Response("Not Found", { status: 404 });
+          }
+          return selectedLawyer;
+        },
+        element: <LawyerDetails />
+      }
+    ]
+  }
+]);
+
+  

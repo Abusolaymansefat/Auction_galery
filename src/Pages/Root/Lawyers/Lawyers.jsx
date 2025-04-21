@@ -7,6 +7,7 @@ const Lawyers = ({data}) => {
     const [displyLawyer, setDisplyLawyer] = useState([]);
     const [showAll, setShowAll] = useState(false)
     useEffect (() => {
+        console.log(data)
         if(showAll){
             setDisplyLawyer(data)
         }
