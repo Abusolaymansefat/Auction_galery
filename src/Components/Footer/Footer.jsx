@@ -5,7 +5,7 @@ import { FaFacebookF, FaGithub, FaLinkedinIn, FaYoutube } from 'react-icons/fa';
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-100 text-center py-10 mt-10 shadow-inner">
+    <footer className="bg-black text-white text-center py-10 mt-10 shadow-inner">
       {/* Logo */}
       <div className="flex justify-center mb-4">
         <img src={navimage} alt="Logo" className="h-12 w-12" />
