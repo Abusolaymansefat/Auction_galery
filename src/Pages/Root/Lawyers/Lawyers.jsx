@@ -1,9 +1,19 @@
-import React, { Suspense,  } from 'react';
+import React, { Suspense, useEffect, useState,  } from 'react';
 import Lawyer from '../../Lawyer/Lawyer';
 import {  } from 'react-router';
 
 
 const Lawyers = ({data}) => {
+    const [displyLawyer, setDisplyLawyer] = useState([]);
+    const [showAll, setShowAll] = useState(false)
+    useEffect (() => {
+        if(showAll){
+            setDisplyLawyer(data)
+        }
+        else{
+            setDisplyLawyer(data.slice(0,6))
+        }
+    }, [data, showAll])
    
     return (
         <div>
@@ -12,7 +22,7 @@ const Lawyers = ({data}) => {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-10">
             <Suspense fallback = {<span>loading......</span>}>
             {
-                data.map((sigleLawyer) => (
+                displyLawyer.map((sigleLawyer) => (
                 <Lawyer
                     key={sigleLawyer.id}
                     sigleLawyer={sigleLawyer}
@@ -20,6 +30,13 @@ const Lawyers = ({data}) => {
     ))
   }
             </Suspense>
+            </div>
+            <div className='text-center mt-4'>
+            <button onClick={() => {
+                setShowAll(prv => !prv)
+                if(showAll) window.scrollTo(0, 400)
+
+            }} className="mt-4 btn btn-success text-2xl py-4 px-6 text-white rounded-2xl">{showAll ? 'Show Less' : 'Show All'}</button>
             </div>
         </div>
     );
