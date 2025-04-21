@@ -60,7 +60,10 @@ const LawyerDetails = () => {
                 <p className='font-semibold'>availability</p>
                 <p className='text-emerald-300 border rounded-2xl p-1'>Lawyer  Available Today</p>
             </div>
-            <p className='text-amber-200 text-sm'><FaClock />to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
+            <div className='flex text-amber-200 gap-1'>
+                <p><FaClock /></p>
+            <p className='text-sm'>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
+            </div>
             <div>
             <button 
                     onClick={() => toast.success('Appointment booked successfully!')} 

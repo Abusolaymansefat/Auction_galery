@@ -3,6 +3,7 @@ import Root from '../Pages/Root/Root/Root';
 import Home from '../Pages/Home/Home';
 import LawyerDetails from '../Pages/LawyerDetails/LawyerDetails';
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
+import Blogs from "../Pages/Blogs/Blogs";
 
 export const router = createBrowserRouter([
   {
@@ -27,6 +28,10 @@ export const router = createBrowserRouter([
           return selectedLawyer;
         },
         element: <LawyerDetails />
+      },
+      {
+        path: "/Blogs",
+        Component: Blogs
       }
     ]
   }
