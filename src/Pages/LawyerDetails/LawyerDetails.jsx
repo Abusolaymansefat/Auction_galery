@@ -55,7 +55,7 @@ const LawyerDetails = () => {
         </div>
       </div>
       <div className="bg-white shadow-lg rounded-xl p-6 items-center space-y-6">
-            <h1 className='text-center text-2xl text-bold bg-emerald-400 rounded-2xl p-3'>Book an Appointment</h1>
+            <button className="mt-6 btn bg-green-500 w-full text-white px-6 py-2 rounded-lg hover:bg-green-600 transition">Book an Appointment</button>
             <div className='flex justify-between'>
                 <p className='font-semibold'>availability</p>
                 <p className='text-emerald-300 border rounded-2xl p-1'>Lawyer  Available Today</p>

@@ -4,6 +4,7 @@ import Home from '../Pages/Home/Home';
 import LawyerDetails from '../Pages/LawyerDetails/LawyerDetails';
 import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 import Blogs from "../Pages/Blogs/Blogs";
+import MyBookings from "../Pages/MyBookings/MyBookings";
 
 export const router = createBrowserRouter([
   {
@@ -30,11 +31,17 @@ export const router = createBrowserRouter([
         element: <LawyerDetails />
       },
       {
+        path:"/myBookings",
+        Component: MyBookings
+      },
+      {
         path: "/Blogs",
         Component: Blogs
       }
     ]
+    
   }
+ 
 ]);
 
   
