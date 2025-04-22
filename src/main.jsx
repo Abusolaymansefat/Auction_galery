@@ -6,11 +6,13 @@ import {
   RouterProvider,
 } from "react-router";
 import { router } from './Router/Router.jsx';
+import { ToastContainer } from 'react-toastify';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <RouterProvider router={router} />
+    <ToastContainer position="top-center"></ToastContainer>
   </StrictMode>,
 )

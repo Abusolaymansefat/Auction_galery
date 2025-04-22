@@ -37,8 +37,9 @@ const blogs = [
 const Blogs = () => {
   return (
     <div className="min-h-screen bg-gray-50 px-4 md:px-16 py-10">
-      <h1 className="text-4xl font-bold text-center mb-12 text-gray-800">Blogs</h1>
-      <div className="grid md:grid-cols-2 gap-8">
+      <h1 className="text-4xl font-bold text-center mb-8 text-gray-800">My Blogs</h1>
+      <p className="text-xl font-semibold text-center mb-8 text-gray-800 px-10">Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
+      <div className=" space-y-8 gap-8">
         {blogs.map((blog) => (
           <div
             key={blog.id}
