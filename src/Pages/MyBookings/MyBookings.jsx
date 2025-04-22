@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { toast } from 'react-toastify';
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
 const MyBookings = () => {
   const [bookings, setBookings] = useState([]);
@@ -33,6 +34,21 @@ const MyBookings = () => {
     <div className="max-w-3xl mx-auto px-4 py-10 space-y-6">
         <h1 className='text-4xl text-center mt-10'>My Today Appointments </h1>
         <p className='text-center p-5'>Our platform connects you with verified, experienced Lawyers across various specialties — all at your convenience.</p>
+
+        {bookings.length > 0 && (
+            <div className="mt-10">
+                <h2 className="text-2xl font-bold text-center mb-4">Consultation Fee Chart</h2>
+                <ResponsiveContainer width={300} height={300}>
+                <BarChart data={bookings} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis dataKey="lawyerName" />
+                    <YAxis />
+                    <Tooltip />
+                    <Bar dataKey="consultationFee" fill="#4ade80" />
+                </BarChart>
+                </ResponsiveContainer>
+            </div>
+     )}
       {bookings.map(({ id, lawyerName, consultationFee, specialization}) => (
         <div key={id} className=" bg-white p-4 rounded-xl space-y-3 shadow">
           <h3 className="text-xl font-bold">{lawyerName}</h3>
