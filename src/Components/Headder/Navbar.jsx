@@ -38,11 +38,6 @@ const Navbar = () => {
       </div>
 
       
-      <div className="navbar-end">
-        <button className="btn btn-success text-2xl px-8 py-6 text-white rounded-2xl hover:bg-green-700">
-          Contact Now
-        </button>
-      </div>
     </div>
   );
 };
