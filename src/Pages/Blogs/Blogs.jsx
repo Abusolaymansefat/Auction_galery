@@ -52,8 +52,8 @@ const Blogs = () => {
             className="bg-gray-300 p-6 rounded-2xl shadow-lg border border-gray-200 hover:shadow-xl transition-all duration-300"
           >
             <h2 className="text-xl font-bold mb-3">{blog.question}</h2>
-            <p className="text-gray-700 leading-relaxed"><span className="text-indigo-600 text-lg ">answer:</span> <br /> {blog.answer}</p>
-            <p>{blog.Date}</p>
+            <p className="text-gray-700 leading-relaxed text-xl"><span className="text-indigo-600 text-lg font-semibold">answer:</span> <br /> {blog.answer}</p>
+            <p className="mt-2 font-semibold"> date: {blog.Date}</p>
           </div>
         ))}
       </div>

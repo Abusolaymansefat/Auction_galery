@@ -38,7 +38,7 @@ const MyBookings = () => {
         {bookings.length > 0 && (
             <div className="mt-10">
                 <h2 className="text-2xl font-bold text-center mb-4">Consultation Fee Chart</h2>
-                <ResponsiveContainer width={300} height={300}>
+                <ResponsiveContainer width={500} height={500}>
                 <BarChart data={bookings} margin={{ top: 20, right: 30, left: 20, bottom: 5 }}>
                     <CartesianGrid strokeDasharray="3 3" />
                     <XAxis dataKey="lawyerName" />
