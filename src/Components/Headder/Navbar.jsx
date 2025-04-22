@@ -13,25 +13,27 @@ const Navbar = () => {
 
       
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1 gap-4 text-2xl">
+        <ul className="menu menu-horizontal px-1 gap-4 text-2xl ">
             <li>
                 <NavLink to="/" className={({ isActive }) =>
-                    isActive ? "text-blue-600 font-semibold" : "text-gray-600"
+                    isActive ? "text-blue-600 font-semibold  hover:underline " : "text-gray-600"
                 }> Home </NavLink>
             </li>
-          <li>
-            <NavLink to="/my-bookings" className={({ isActive }) =>
-                isActive ? "text-blue-600 font-semibold" : "text-gray-600"
-              }> My-Bookings </NavLink>
-          </li>
+            <li>
+                <NavLink to="/lawyers" className={({ isActive }) =>
+                  isActive ? "text-blue-600 font-semibold hover:underline" : "text-gray-600"
+                }>
+                  Lawyers
+                </NavLink>
+             </li>
           <li>
             <NavLink to="/blogs" className={({ isActive }) =>
-                isActive ? "text-blue-600 font-semibold" : "text-gray-600"
+                isActive ? "text-blue-600 font-semibold hover:underline" : "text-gray-600"
               }>Blogs </NavLink>
           </li>
           <li>
             <NavLink to="/contact Us" className={({ isActive }) =>
-              isActive ? "text-blue-600 font-semibold" : "text-gray-600" }> Contact Us
+              isActive ? "text-blue-600 font-semibold hover:underline" : "text-gray-600" }> Contact Us
             </NavLink>
           </li>
         </ul>
